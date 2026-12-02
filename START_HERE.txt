@@ -1,0 +1,11 @@
+AIRBNB SNOWFLAKE dbt PROJECT - START HERE (WINDOWS)
+
+1. Extract the repository to a local folder.
+2. Install Python 3.10, 3.11, 3.12 or 3.13 and ensure the Python launcher is available.
+3. Download the four Inside Airbnb source files listed in data/raw/README.md into data/raw/.
+4. Run setup_windows.bat. It creates a local .venv, installs requirements, and creates profiles.yml from profiles.yml.example if needed.
+5. Edit profiles.yml locally with your Snowflake account, user and password. Never commit this file.
+6. Run: python run_pipeline.py
+7. Open the dashboard: streamlit run dashboard/streamlit_app.py
+
+For complete Mac and Windows instructions, see HOW_TO_RUN.md. For the data and model walkthrough, see PROJECT_GUIDE.md.

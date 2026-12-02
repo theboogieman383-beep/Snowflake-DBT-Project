@@ -1,0 +1,7 @@
+dbt-core==1.11.11
+dbt-snowflake==1.11.5
+snowflake-connector-python[pandas]==4.6.0
+pyyaml==6.0.3
+streamlit==1.57.0
+pandas==2.3.3
+altair==6.1.0
